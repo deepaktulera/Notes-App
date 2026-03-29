@@ -26,10 +26,10 @@ const App = () => {
   }
 
   return (
-    <div className='bg-black text-white flex flex-wrap gap-10 overflow-y-auto sm:overflow-hidden sm:gap-10 lg:grid lg:grid-cols-2 sm:justify-between h-screen w-screen box-border'>
+    <div className='bg-black text-white flex flex-col gap-2 justify-evenly overflow-y-auto sm:overflow-hidden sm:gap-10 lg:grid lg:grid-cols-2 sm:justify-between h-screen w-screen box-border'>
       <form onSubmit={(elem) => {
         submitHandler(elem);
-      }} className='flex p-10 gap-4 flex-col h-1/2 w-full'>
+      }} className='flex pt-10 px-10 gap-4 flex-col h-1/2 w-full'>
         <h1 className='text-white text-5xl py-4'>Add Notes</h1>
 
         {/* First Title */}
@@ -49,7 +49,7 @@ const App = () => {
       </form>
 
 
-      <div className='h-52 sm:h-full w-full sm:overflow-y-auto sm:border-l-2 p-8'>
+      <div className='h-52 sm:h-full w-full sm:overflow-y-auto sm:border-l-2 px-8 pb-8'>
         <h1 className='w-full text-5xl text-centern py-4'>Your Notes</h1>
         <div className='h-fit lg:h-full w-full px-6 lg:flex-wrap lg:p-0 flex overflow-x-auto lg:overflow-none gap-10 '>
           {task.map((elem , idx) =>{
