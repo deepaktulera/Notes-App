@@ -26,7 +26,7 @@ const App = () => {
   }
 
   return (
-    <div className='bg-black text-white flex flex-col gap-2 justify-evenly overflow-y-auto sm:overflow-hidden sm:gap-10 lg:grid lg:grid-cols-2 sm:justify-between h-screen w-screen box-border'>
+    <div className='bg-black text-white flex flex-col gap-2 justify-evenly overflow-y-auto scroll-auto sm:overflow-hidden sm:gap-10 lg:grid lg:grid-cols-2 sm:justify-between h-screen w-screen box-border'>
       <form onSubmit={(elem) => {
         submitHandler(elem);
       }} className='flex pt-10 px-10 gap-4 flex-col h-1/2 w-full'>
